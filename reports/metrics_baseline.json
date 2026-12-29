@@ -1,0 +1,43 @@
+{
+  "pipeline": "baseline",
+  "k": 4,
+  "silhouette": 0.4411,
+  "location_code_range_per_cluster": {
+    "0": {
+      "min": 22,
+      "max": 32
+    },
+    "1": {
+      "min": 0,
+      "max": 10
+    },
+    "2": {
+      "min": 11,
+      "max": 21
+    },
+    "3": {
+      "min": 33,
+      "max": 42
+    }
+  },
+  "classifier_metrics": {
+    "Decision Tree": {
+      "Accuracy": 1.0,
+      "Precision": 1.0,
+      "Recall": 1.0,
+      "F1-Score": 1.0
+    },
+    "Random Forest": {
+      "Accuracy": 1.0,
+      "Precision": 1.0,
+      "Recall": 1.0,
+      "F1-Score": 1.0
+    },
+    "Logistic Regression": {
+      "Accuracy": 1.0,
+      "Precision": 1.0,
+      "Recall": 1.0,
+      "F1-Score": 1.0
+    }
+  }
+}

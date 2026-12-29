@@ -1,0 +1,6 @@
+CustomerID,TransactionAmount,AccountBalance,CustomerAge,TransactionDuration
+C001,950.00,4100.00,41,115
+C002,180.50,5200.00,47,260
+C003,95.20,1200.00,22,85
+C004,240.00,11800.00,48,95
+C005,150.75,4300.00,68,80

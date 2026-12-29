@@ -1,0 +1,76 @@
+{
+  "pipeline": "v2",
+  "rows_raw": 2537,
+  "rows_clean": 2135,
+  "features": [
+    "TransactionAmount",
+    "AccountBalance",
+    "CustomerAge",
+    "TransactionDuration"
+  ],
+  "k": 5,
+  "silhouette": 0.258,
+  "silhouette_by_k": {
+    "2": 0.2425,
+    "3": 0.249,
+    "4": 0.2422,
+    "5": 0.258,
+    "6": 0.2366,
+    "7": 0.2443,
+    "8": 0.2468,
+    "9": 0.2485,
+    "10": 0.2493
+  },
+  "segment_names": {
+    "0": "High-Value Spenders",
+    "1": "Long-Session Users",
+    "2": "Young Customers",
+    "3": "Affluent Savers",
+    "4": "Senior Customers"
+  },
+  "segment_sizes": {
+    "0": 314,
+    "1": 306,
+    "2": 532,
+    "3": 432,
+    "4": 551
+  },
+  "classifier_metrics": {
+    "Decision Tree": {
+      "CV F1 (train)": 0.9335,
+      "Accuracy": 0.9563,
+      "Precision": 0.9565,
+      "Recall": 0.9563,
+      "F1-Score": 0.9562
+    },
+    "Random Forest": {
+      "CV F1 (train)": 0.9604,
+      "Accuracy": 0.9626,
+      "Precision": 0.9626,
+      "Recall": 0.9626,
+      "F1-Score": 0.9625
+    },
+    "Logistic Regression": {
+      "CV F1 (train)": 0.9866,
+      "Accuracy": 0.9844,
+      "Precision": 0.9846,
+      "Recall": 0.9844,
+      "F1-Score": 0.9844
+    },
+    "Random Forest (tuned)": {
+      "CV F1 (train)": 0.961,
+      "Accuracy": 0.9532,
+      "Precision": 0.9532,
+      "Recall": 0.9532,
+      "F1-Score": 0.9529
+    }
+  },
+  "selected_model": "Logistic Regression",
+  "rf_best_params": {
+    "clf__max_depth": 10,
+    "clf__min_samples_leaf": 1,
+    "clf__min_samples_split": 2,
+    "clf__n_estimators": 100
+  },
+  "random_state": 42
+}

@@ -1,0 +1,6 @@
+Segment,Name,Customers,Share,TransactionAmount,AccountBalance,CustomerAge,TransactionDuration,TopCustomerOccupation,TopChannel,TopTransactionType
+0,High-Value Spenders,314,0.147,845.8,4226.1,43.3,120.1,Student (30%),ATM (34%),Debit (76%)
+1,Long-Session Users,306,0.143,214.1,5320.5,45.4,238.3,Engineer (32%),Branch (36%),Debit (79%)
+2,Young Customers,532,0.249,197.2,1657.0,26.0,98.7,Student (75%),Branch (38%),Debit (78%)
+3,Affluent Savers,432,0.202,226.0,10462.0,45.3,99.1,Doctor (67%),Branch (34%),Debit (76%)
+4,Senior Customers,551,0.258,186.5,4571.0,62.4,91.8,Retired (65%),ATM (36%),Debit (77%)

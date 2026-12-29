@@ -1,0 +1,7 @@
+-r requirements.txt
+pytest>=7.4
+ruff>=0.5
+# to re-run the exploratory notebooks
+jupyter
+seaborn>=0.13
+yellowbrick>=1.5   # elbow plot in notebook 01 (uses force_model=True with scikit-learn >= 1.6)
